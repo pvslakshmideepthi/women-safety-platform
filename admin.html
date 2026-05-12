@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="images/logo.png">
+<title>Admin Panel - bSafe</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>bSafe Admin</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="dashboard.html">User Dashboard</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Admin Dashboard</h2>
+    <p>Monitor users and emergency alerts</p>
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h3>Total Users</h3>
+        <p id="totalUsers">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Total Alerts</h3>
+        <p id="totalAlerts">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Recent Alert</h3>
+        <p id="recentAlert">No Alerts</p>
+    </div>
+
+</section>
+<section style="padding:40px;">
+
+    <h2 style="margin-bottom:20px; color:#d90429;">
+        Emergency Alert Records
+    </h2>
+
+    <table border="1" width="100%" cellpadding="10">
+
+        <thead style="background:#d90429; color:white;">
+
+            <tr>
+                <th>User</th>
+                <th>Time</th>
+                <th>Status</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="alertTableBody">
+
+        </tbody>
+
+    </table>
+
+</section>
+<script src="js/admin.js"></script>
+<footer>
+    <p>© 2026 bSafe - Women Safety & Emergency Assistance Platform</p>
+</footer>
+</body>
+</html>
